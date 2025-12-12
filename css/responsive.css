@@ -1,0 +1,653 @@
+@media screen and (max-width: 1024px) {
+  .video {
+    padding-top: 85px;
+  }
+
+  .service1content {
+    position: absolute;
+    bottom: 1px;
+    left: 0;
+  }
+
+  .service1content h4 {
+    font-size: 20px;
+    color: #fff;
+    padding-left: 7px;
+  }
+
+  .service1content p {
+    padding-left: 9px;
+    font-size: 14px;
+  }
+
+  .service2content h4 {
+    font-size: 20px;
+    color: #fff;
+    padding-left: 7px;
+  }
+
+  .service2content p {
+    padding-left: 9px;
+    font-size: 14px;
+  }
+
+  .service3content h4 {
+    font-size: 20px;
+    color: #fff;
+    padding-left: 7px;
+  }
+
+  .service3content p {
+    padding-left: 9px;
+    font-size: 14px;
+  }
+
+  .marquee span img {
+    width: 78%;
+    margin: 0 59px;
+  }
+
+}
+
+@media screen and (max-width: 768px) {
+  .marquee span img {
+    width: 78%;
+    margin: 0 50px;
+  }
+  .heroconts {
+    padding-top: 124px;
+}
+.hero {
+    background-image: url(../asset/hero.png);
+    height: 368px;
+}
+.serviceimg3 {
+    padding-top: 12px;
+}
+}
+
+@media screen and (max-width: 628px) {
+  .logo img {
+    width: 125px;
+  }
+
+  .hero {
+    height: 226px;
+  }
+
+  .video {
+    padding-top: 1px;
+  }
+
+  .aboutcont2 h6 {
+    padding-top: 0;
+  }
+
+  .aboutcont2 p {
+    padding-top: 0;
+  }
+
+  .abotimg {
+    margin-top: 20px;
+  }
+
+  .abotimg2 img {
+    width: 81%;
+  }
+
+  .imgvideo {
+    margin-top: 166px;
+  }
+
+  .iconimg i {
+    font-size: 49px;
+  }
+
+  .iconimg {
+    position: absolute;
+    top: 30%;
+    right: 43%;
+  }
+
+.marquee {
+    padding-top: 60px;
+  }
+
+  .servicecontent {
+    display: block;
+  }
+
+  .servicecontent h3 {
+    font-size: 27px;
+    padding-bottom: 7px;
+  }
+
+  .serviceimg1 {
+    margin-top: 41px;
+  }
+
+  .transs {
+    padding-top: 2px;
+  }
+
+  .marquee span img {
+    width: 77%;
+    margin: 0 52px;
+  }
+}
+
+
+
+
+
+
+
+/* about */
+@media screen and (max-width: 1024px) {
+  .heroa {
+    height: 340px;
+  }
+
+  .herocont h1 {
+    padding-top: 156px;
+  }
+
+  .count span {
+    font-size: 116px;
+  }
+
+  .deliver p {
+    padding-bottom: 107px;
+  }
+
+  .rect {
+    margin-right: 20px;
+    padding: 14px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heroa {
+    height: 305px;
+  }
+
+  .count span {
+    font-size: 90px;
+  }
+
+  .aboutconetnt {
+    padding-top: 0px;
+  }
+
+  .aboutcont2 h3 {
+    padding-top: 0px;
+    font-size: 28px;
+  }
+
+  .abotimg2 {
+    position: absolute;
+    top: 149px;
+    left: 42px;
+  }
+
+  .abotimg img {
+    width: 87%;
+  }
+
+  .abotimg2 img {
+    width: 98%;
+  }
+
+  .trans {
+    padding-top: 41px;
+  }
+
+  .com h4 {
+    font-size: 20px;
+    text-align: none;
+  }
+
+  .awardscon p {
+    font-size: 19px;
+    max-width: none;
+    font-weight: 500;
+    padding-top: 33px;
+  }
+
+  .rectcont {
+    gap: 84px;
+  }
+
+  .rect {
+    margin-right: 20px;
+    padding: 14px;
+  }
+
+  .com p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 628px) {
+  .heroa {
+    height: 226px;
+  }
+
+  .count {
+    display: block;
+  }
+
+  .count span {
+    font-size: 68px;
+  }
+
+  .abotimg2 {
+    position: absolute;
+    top: 127px;
+    left: 48px;
+  }
+
+  .abotimg img {
+    width: 70%;
+  }
+
+  .abotimg2 img {
+    width: 81%;
+  }
+
+  .deliver p {
+    padding-bottom: 0px;
+  }
+
+  .marquee span {
+    font-size: 50px;
+  }
+
+  .compnaycont h2 {
+    font-size: 30px;
+  }
+
+  .company {
+    padding-top: 31px;
+  }
+
+  .linea {
+    margin-left: 10px;
+  }
+
+  .deliver p {
+    transform: none;
+    FONT-SIZE: 24PX;
+    padding-bottom: 0px;
+    max-width: none;
+  }
+
+  .trans {
+    padding-top: 152px;
+  }
+
+  .contact {
+    margin-top: 44px;
+  }
+
+  .fot {
+    display: block;
+    line-height: 28px;
+  }
+
+  .awardcont h2 {
+    font-size: 29px;
+  }
+
+  .footer {
+    margin-top: 70px;
+  }
+
+  .awards {
+    padding-top: 21px;
+  }
+
+  .dot {
+    width: 50px;
+    height: 50px;
+  }
+
+  .dot i {
+    font-size: 22px;
+  }
+
+  .footercont h3 {
+    color: #fff;
+    font-size: 30px;
+  }
+
+  .logolst {
+    margin-top: 36px;
+  }
+
+  .logolst img {
+
+    width: 50%;
+  }
+
+  .logoicon {
+    margin-top: 20px ;
+  }
+
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* services */
+@media screen and (max-width: 1024px) {
+  .trackcont {
+    padding-top: 49px;
+    padding-left: 11px;
+  }
+  .hdmenu {
+
+    padding-top: 16px;
+}
+.testicont {
+    margin-top: 0px;
+}
+  .trackcont h2 {
+    font-size: 24px;
+  }
+
+  .trackcont p {
+    font-size: 14px;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .hdmenu {
+    gap: 19px;
+  }
+      .herocont h1 {
+        padding-top: 118px;
+      }
+
+  .mobTogg {
+    margin-left: 24px;
+    position: relative;
+    z-index: 22;
+  }
+
+  .mainmenu {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: #fff;
+    opacity: 0;
+    visibility: hidden;
+    transition: all 0.3s;
+    transform: translateX(80px);
+  }
+
+  .mainmenu.show {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+  }
+
+  .menu {
+    display: block;
+    padding-top: 100px;
+  }
+
+  .menu a {
+    font-size: 20px;
+    display: block;
+    margin-bottom: 12px;
+  }
+
+  .mobTogg span {
+    display: block;
+    background-color: #000;
+    margin: 6px 0;
+    display: block;
+    width: 28px;
+    height: 2px;
+    transition: all 0.3s;
+  }
+
+  .mobTogg.show span:nth-child(2) {
+    width: 0;
+  }
+
+  .mobTogg.show span:nth-child(1) {
+    transform: rotate(45deg) translate(10px, 10px);
+  }
+
+  .mobTogg.show span:nth-child(3) {
+    transform: rotate(-45deg) translate(2px, -2px);
+  }
+
+  .heros {
+    height: 414px;
+  }
+    .herocont h1 {
+        padding-top: 149px;
+    }
+  .trackcontent {
+    display: block;
+  }
+
+  .trackcont {
+    padding-bottom: 20px;
+  }
+
+  .trackcont p {
+    font-size: 16px;
+  }
+
+  .imgtest img {
+    width: 104%;
+  }
+
+  .testicont {
+    margin-top: 8px;
+  }
+
+  .conttes p {
+    font-size: 16px;
+    line-height: 20px;
+    font-weight: 500;
+    max-width: 544px;
+    padding-top: 9px;
+  }
+
+  .conttes h5 {
+    font-size: 16px;
+  }
+
+  .testicont i {
+    font-size: 27px;
+  }
+
+  .contemail {
+    font-size: 16px;
+  }
+
+  .contact {
+    width: 95%;
+  }
+}
+
+@media screen and (max-width: 480px) {
+  .logo img {
+    width: 125px;
+  }
+      .heros{
+        height: 202px !important;
+    }
+
+.heroconts{
+padding-top: 20px;
+}
+.heroconts  h1{
+  font-size: 18px;
+}
+  .heroc {
+    height: 226px;
+  }
+
+  .herocont h1 {
+    padding-top: 131px;
+    padding-left: 48px;
+    font-size: 38px;
+  }
+
+  .imgtest img {
+    width: 100%;
+  }
+
+  .trackcont p {
+    max-width: none;
+  }
+
+  .fot {
+    display: block;
+    line-height: 28px;
+  }
+
+  .footercont h3 {
+    font-size: 28px;
+  }
+
+  .contact {
+    margin-top: 39px;
+  }
+}
+
+
+/* contact */
+@media screen and (max-width: 1024px) {
+  .heros {
+    height: 316px;
+  }
+
+  .rectc a {
+    font-size: 14px;
+  }
+
+  .rectc2 h6 {
+    padding-top: 6px;
+  }
+
+  .rectc2 a {
+    font-size: 20px;
+  }
+
+  .nameinputc {
+    padding: 10px;
+    width: 271px;
+  }
+
+  .msginputc {
+    width: 94%;
+  }
+}
+
+@media screen and (max-width: 768px) {
+  .heroc {
+    height: 316px;
+  }
+
+  .herocont h1 {
+    padding-top: 188px;
+    padding-left: 42px;
+  }
+
+  .rectc h5 {
+    font-size: 18px;
+  }
+
+  .rectc2 a {
+    font-size: 14px;
+  }
+
+  .formcont {
+    display: block;
+  }
+
+  .msginputc {
+    width: 126%;
+  }
+
+  .imgc {
+    padding-top: 33px;
+  }
+}
+
+@media screen and (max-width: 628px) {
+  .heroc {
+    height: 226px;
+  }
+
+  .hdmenu {
+    padding-top: 0px;
+  }
+
+  .button {
+    font-size: 14px;
+  }
+
+  .herocont h1 {
+    padding-top: 128px;
+    font-size: 36px;
+  }
+
+
+  .rectc2 {
+    margin-top: 41px;
+  }
+
+  .nameinputc {
+    width: 100%;
+  }
+
+  .fomr1 {
+    display: block;
+    padding-top: 0;
+  }
+
+  .msginputc {
+    width: 100%;
+  }
+
+  label {
+    padding-top: 20px;
+  }
+
+  .messagec {
+    padding-top: 0;
+  }
+
+  .name {
+    padding-bottom: 0;
+  }
+}
